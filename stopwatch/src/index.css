@@ -1,0 +1,72 @@
+/* Container styling for a centered, premium feel */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #0f0f0f; /* Rich Black */
+  color: #ffffff;
+  font-family: 'Playfair Display', serif; /* Or a clean Sans-Serif like Montserrat */
+}
+
+h1 {
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4af37; /* Metallic Gold */
+  margin-bottom: 0px;
+}
+
+h2 {
+  font-weight: 200;
+  font-size: 1rem;
+  color: #a0a0a0;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+
+/* The Timer Display - Minimalist and Bold */
+.timer-display {
+  font-size: 5rem;
+  font-weight: 100;
+  margin: 3rem 0;
+  color: #ffffff;
+  border-top: 1px solid #d4af37;
+  border-bottom: 1px solid #d4af37;
+  padding: 20px 0;
+  width: 350px;
+  text-align: center;
+}
+
+/* Button Layout */
+.controls {
+  display: flex;
+  gap: 30px;
+}
+
+/* Elegant Button Styling */
+button {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #d4af37;
+  padding: 10px 40px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+button:hover {
+  background: #d4af37;
+  color: #0f0f0f;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+/* Specific styling for the 'End' state if you want a subtle warning */
+.btn-stop:hover {
+  border-color: #ffffff;
+  background: #ffffff;
+}
